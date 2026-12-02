@@ -1,0 +1,13 @@
+{
+  "name": "bandidos",
+  "version": "1.4.1",
+  "private": true,
+  "description": "BANDidos: joc de bases de bandes valencianes",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

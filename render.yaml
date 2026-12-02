@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: bandidos
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
